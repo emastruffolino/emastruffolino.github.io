@@ -10,7 +10,7 @@ format:
 
 <span style="color: #FF4785;">**ARTICLES IN PEER-REVIEWED JOURNALS**</span>
 
-- Fauser S., **Struffolino E.** (2027) [**(Mis)matches Between Actual and Preferred Work Hours: A Dynamic Analysis of Post-Birth Trajectories Among Parents in Germany**](), *Journal of Marriage and Family*, forthcoming [Replication files](). 
+- Fauser S., **Struffolino E.** (2027) [**(Mis)matches Between Actual and Preferred Work Hours: A Dynamic Analysis of Post-Birth Trajectories Among Parents in Germany**](), *Journal of Marriage and Family*, forthcoming, [Replication files](https://osf.io/yeqcj/overview). 
 
 - Hornung M., **Struffolino E.** (2025), [**Partnership constellation and poverty beyond the migrant/non-migrant dichotomy: An exploratory, gendered analysis in Germany**](https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/1268), *Journal of Family Research*, vol. 37, pp. 395–417. Open access. [Replication files](https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/1268).
 

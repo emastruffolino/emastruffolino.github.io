@@ -8,7 +8,10 @@ format:
     
 ---
 
+<span style="color: #FF4785;">**2026**</span>
 
+ * Marchetti N., **Struffolino E.** (2026), [**Segregazione residenziale e svantaggio socioeconomico: la risposta di Milano e Roma**](https://eticaeconomia.it/segregazione-residenziale-e-svantaggio-socioeconomico-la-risposta-di-milano-e-roma), *Menabò di Etica & Economia* 
+ 
 <span style="color: #FF4785;">**2025**</span>
 
  * **Struffolino E.**, Zagel H., Dueñas Marmolejo E. (2025), [**When crisis slows reform (and once again, women pay the price) **](https://www.naspread.eu/en/contributions-en/articles-en/when-crisis-slows-reform-and-once-again-women-pay-the-price.html), NaspRead (ITA/EN).
@@ -19,10 +22,10 @@ format:
 
   * **Struffolino E.** (2024), [**Le pensioni delle donne, tra carriere interrotte e ricompense diseguali**](https://naspread.eu/it/contributi-it/articoli-it/le-pensioni-delle-donne-tra-carriere-interrotte-e-ricompense-diseguali.html), MENABÒ n.218.
   
-  * **Struffolino E.**, Rowold C., Fasang A. (2024), [**I divari di genere non finiscono mai: la disuguaglianza pensionistica di genere i Italia e in Germania**](https://eticaeconomia.it/i-divari-di-genere-non-finiscono-mai-la-disuguaglianza-pensionistica-di-genere-in-italia-e-in-germania/), NaspRead.
+  * **Struffolino E.**, Rowold C., Fasang A. (2024), [**I divari di genere non finiscono mai: la disuguaglianza pensionistica di genere i Italia e in Germania**](https://eticaeconomia.it/i-divari-di-genere-non-finiscono-mai-la-disuguaglianza-pensionistica-di-genere-in-italia-e-in-germania/), NaspRead (ITA/EN)
 
 
-  * **Struffolino E.** (2024), [**Le pensioni delle donne, tra carriere interrotte e ricompense diseguali**](https://naspread.eu/it/contributi-it/articoli-it/le-pensioni-delle-donne-tra-carriere-interrotte-e-ricompense-diseguali.html), Napsread.eu.
+  * **Struffolino E.** (2024), [**Le pensioni delle donne, tra carriere interrotte e ricompense diseguali**](https://naspread.eu/it/contributi-it/articoli-it/le-pensioni-delle-donne-tra-carriere-interrotte-e-ricompense-diseguali.html), Napsread (ITA/EN).
 
 <span style="color: #FF4785;">**2023**</span>
 
